@@ -1,6 +1,6 @@
 using System;
 namespace LegacyRenewalApp;
-class RenewalValidator
+public class RenewalValidator
 {
     public void Validate(int custormerId, string planCode, int seatCount,string payment)
     {
