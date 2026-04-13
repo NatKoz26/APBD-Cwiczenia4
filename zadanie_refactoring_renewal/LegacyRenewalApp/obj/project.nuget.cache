@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "gw0OkDyTqJQ=",
+  "dgSpecHash": "fnqS4O3Mqos=",
   "success": true,
-  "projectFilePath": "/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_4/zadanie_refactoring_renewal/LegacyRenewalApp/LegacyRenewalApp.csproj",
+  "projectFilePath": "C:\\Users\\kozlo\\Desktop\\PJATK\\APBD\\Zadania_3\\APBD-Cwiczenia4\\zadanie_refactoring_renewal\\LegacyRenewalApp\\LegacyRenewalApp.csproj",
   "expectedPackageFiles": [
-    "/Users/pgago/.nuget/packages/microsoft.netcore.app.ref/8.0.15/microsoft.netcore.app.ref.8.0.15.nupkg.sha512",
-    "/Users/pgago/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.15/microsoft.aspnetcore.app.ref.8.0.15.nupkg.sha512"
+    "C:\\Users\\kozlo\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.17\\microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\kozlo\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.17\\microsoft.windowsdesktop.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\kozlo\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.17\\microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512"
   ],
   "logs": []
 }
